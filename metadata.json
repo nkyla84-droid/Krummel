@@ -1,0 +1,6 @@
+{
+  "name": "Krummel",
+  "description": "Krummel by Kyla Nel — Artisanal South African cakes, Biscoff truffles, lemon meringue tarts, bespoke occasion spreads, and B2B catering with WhatsApp checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
